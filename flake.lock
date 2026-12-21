@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1778079884,
-        "narHash": "sha256-zbjpbZcd1/HZoGevEq+f+lJVPeotD0e23byTOVX+Yrw=",
+        "lastModified": 1797793741,
+        "narHash": "sha256-5dC8uGDfHwUyiVQvLQ8IQzvmFYJ6zYOh15Z7eAHOUZw=",
         "owner": "xifan2333",
         "repo": "sherpa-onnx-flake",
-        "rev": "c9497aba77df43a7359a3e3b63bfb666fac4c88f",
+        "rev": "419f7cb729882d9bb1685be8b2497912c7c12a32",
         "type": "github"
       },
       "original": {
